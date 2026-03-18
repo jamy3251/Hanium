@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.claude/
+=2.6
+*.pdf
+*.hwp
+
+# data 중 PDF, HTML, 임시 파일 제외 / JSON은 포함
+data/pdfs/
+data/charts/
+data/yearly_stats/
+data/*.csv
+data/*.html
+data/analysis_result.json
+data/idea_analysis.json

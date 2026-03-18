@@ -1,0 +1,350 @@
+[
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "CV",
+    "title": "Lab 장애물 회피와 비평탄 지형 극복이 가능한 바퀴형 지능로봇"
+  },
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "하리공업",
+    "title": "깊이 인식 카메라와 인공지능을 활용한 테이블 인터페이스 및 디스플레이 장치"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "아주파이팅",
+    "title": "귀찮음은 그만! LLM을 이용해 한 문장이면 끝나는 일정 관리 서비스, 한끝"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "IONIA",
+    "title": "ROS 기반 이륜 직립 경비로봇 및 플랫폼 개발"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "ANIL",
+    "title": "틸트로터형 자율주행 eVTOL 개발"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "따라갈래",
+    "title": "최신 객체검출 모델과 추적모델의 Online 객체 추적 모델 연구개발"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "Jammin_E",
+    "title": "주파수 변조 레이더 기반 안티드론 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "킹갓로보틱스",
+    "title": "인공지능 기반 변기 청소 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "JALK3",
+    "title": "델타로봇을 이용한 미들마일 통합 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "성공하면A+아닙니까?",
+    "title": "Manipulator을 활용한 Rover형 재난 구조 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "요리조리",
+    "title": "인공지능 유사도를 활용한 재료 기반 음식 추천 AR 서비스 개발"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "SpooNS",
+    "title": "인건비 절감과 효율적인 운영을 위한 맞춤형 스마트 주방 솔루션“SpooNS”(스푼스)"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "한시십일분",
+    "title": "[생성형AI] 인공지능을 사용한 홈페이지 자동 제작 플랫폼 (OpenAI/ChatGPT)"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "포키",
+    "title": "LLM, RAG 기술을 활용한 토론 보조 애플리케이션"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "2024",
+    "title": "ICT MENTORING EXPO 07"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "FPIZA",
+    "title": "임베디드)첨단운전자보조시스템(ADAS)을 위한 전력 최적화 방안 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "handas",
+    "title": "지능형 운전자보조시스템을 위한 비전기반 객체인식 및 충돌회피 시나리오 응용 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "코드",
+    "title": "버디 생성형 AI를 활용한 개발단계 맞춤형 코딩자동화도구 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "에코테크",
+    "title": "이노베이터스 인공지능 기술을 이용한 스마트 분리수거 쓰레기통"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "FiveDevs",
+    "title": "Vision AI를 활용한 급경사지 모니터링 시스템 개선"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "스마트도서관로봇",
+    "title": "스마트 도서관 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "MechAI",
+    "title": "AI기반 도서관 안내 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "싹쓰리",
+    "title": "인공지능을 활용한 smart gate"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "져니버디",
+    "title": "생성성 AI 기반 클라우드 네이티브 여행 플랫폼 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "IRCIR",
+    "title": "거대언어모델(LLM)을 활용한 로봇 인터럭션"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "L&K",
+    "title": "스마트 팩토리 환경을 위한 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "Re-balance",
+    "title": "수평 유지 주행 모빌리티"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "모자람",
+    "title": "생성형 AI 모델을 사용한 헤어스타일 가상체험 기술과 가발 커머스 플랫폼(MOJARAM)"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "amr",
+    "title": "tractor 자율주행 AMR Tractor"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "2024",
+    "title": "ICT MENTORING EXPO 08"
+  },
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "리버블",
+    "title": "시각장애인 대상 음성인식을 통한 자동문진표 작성 기술 개발"
+  },
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "메카트로봇",
+    "title": "시각 장애인의 보행을 위한 IoT 자율주행 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "히어로드",
+    "title": "청각장애인의 개인 수어 통역사"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "아기자기",
+    "title": "시각장애인 부모의 육아 지원 위한 Vision AI 기반 스마트 침대"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "Mobility",
+    "title": "Makers 장애인을 위한 자율주행 AMR 휠체어"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "UnHappy",
+    "title": "디지털 문맹자를 위한 AI 대화형 키오스크"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "Radus",
+    "title": "시각 및 청각 장애인 폐암 환자의 방사선 치료시 호흡 동기 연습장치 개발"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "읽기쉬운문서",
+    "title": "경계선 지능인과 노인이 중요 문서를 쉽게 이해하도록 LM을 활용한 읽기 쉬운 설명서 생성"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "The",
+    "title": "Avengers 챗GPT 기반 장애인의 생활 불편 해소 AI 음성비서 서비스"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "스포츠패밀리",
+    "title": "장애인 체형교정을 위한 AI기반 피트니스 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "손이음",
+    "title": "수어 사용자를 위한 AI 기반 수어 번역기 개발 및 수화통역 자격 정보 구축"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "2024",
+    "title": "ICT MENTORING EXPO 09"
+  },
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "4ragrant",
+    "title": "AI 향수: 챗봇과 함께하는 IoT 기반 DIY 향수 제작 플랫폼"
+  },
+  {
+    "contest": "",
+    "grade": "대상",
+    "team": "Volare",
+    "title": "NLP 기반 소설 IP 확장 솔루션"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "모여라",
+    "title": "열정 부모 복제 AI 대화 서비스 : “CLONING”"
+  },
+  {
+    "contest": "",
+    "grade": "금상",
+    "team": "동네방네",
+    "title": "SAFE-CID : 범죄 예방 디자인을 위한 gis 데이터 및 생성형 ai 활용"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "Fortran",
+    "title": "인공지능(AI) 기반의 포트홀 탐지 및 차량 손상 방지 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "쉬는시간을",
+    "title": "지켜조 대학생의 효율적 쉬는시간 활용을 돕는 매점-강의실 인증형 자율주행 배달 로봇"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "전전",
+    "title": "산업환경에서 AI 협동로봇 prototype개발"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "무무",
+    "title": "생성형 AI를 활용한 한국 전통 무용 스타일 분류 및 보존 기술 연구"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "소수지기",
+    "title": "사용자 감정 기반 Text-to-Video 기술과 IoT 장치를 활용한 아트 테라피 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "은상",
+    "team": "뉴땡",
+    "title": "마음챙김 기반 스트레스 해소(MBSR)를 위한 디지털 산책 콘텐츠"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "safeT",
+    "title": "AI 기술을 이용한 스마트 전동킥보드 안전 시스템"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "데이터리더즈",
+    "title": "비정형데이터 가명처리 기술 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "흰지팡이",
+    "title": "옐로우카펫: 스마트 점자블록을 이용한 실내 네비게이션 솔루션"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "반려심경",
+    "title": "청진음 파형 분석을 통한 반려동물 심폐질환 조기진단 디바이스 및 앱 개발"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "이리오너라",
+    "title": "VR을 이용한 역사 속 주인공 체험"
+  },
+  {
+    "contest": "",
+    "grade": "동상",
+    "team": "2024",
+    "title": "ICT MENTORING EXPO 10"
+  }
+]

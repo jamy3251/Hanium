@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+lxml
+pdfplumber
+python-dotenv
+sentence-transformers
+rich
+selenium
+webdriver-manager
+pytesseract
+Pillow
+streamlit
+matplotlib
